@@ -2,14 +2,39 @@
 __pycache__/
 *.py[cod]
 *$py.class
+*.so
+.Python
 venv/
 env/
-.env
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+*.egg-info/
+dist/
+build/
 
 # Docker
 *.log
 
+# Environment variables
+.env
+.env.local
+
 # OS
 .DS_Store
 Thumbs.db
-EOF
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+health-check-log.txt
+*.log
