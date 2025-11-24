@@ -1,0 +1,16 @@
+# Core Framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+
+# System Monitoring
+psutil==6.1.0
+
+# Production Server (optional but recommended)
+gunicorn==23.0.0
+
+# Data Validation
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# HTTP Client
+httpx==0.28.0
